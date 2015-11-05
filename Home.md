@@ -2,5 +2,5 @@
 
 # Index (à la fin, parce-que le tout repose déjà sur une première pierre bancale)
 
-[Base de données de jeux de mots et autre vilénies existants](JDMBDD)
-[Le code](le_quote)
+* [Base de données de jeux de mots et autre vilénies existants](JDMBDD)
+* [Le code](le_quote)
