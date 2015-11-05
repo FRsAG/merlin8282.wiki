@@ -4,5 +4,5 @@
 
 * [Base de données de jeux de mots et autre vilénies existants](JDMBDD)
 * [Le code](le_quote)
-* [Histoire](histoire)
+* Histoire
     * [La venue sur #frsag](frsag)
