@@ -1,1 +1,1 @@
-[} <-- ceci est la première pierre ajoutée à les 10 fils (deux fois des quintuplés, c'est pas évident).
+[} <-- ceci est la première pierre ajoutée à les 10 fils (deux fois des quintuplés, c'est pas évident). Oui je sais elle est tordue (au moins autant que le premier jeu de mots), mais on n'a pas trouvé mieux, et celle-là était en promotion carambar.
