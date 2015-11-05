@@ -226,11 +226,11 @@
 
 ***
 
-11:14 < A> c'est galère de pas trouver la source de son problème
-11:14 < A> vous faites comment vous ?
-11:14 < merlin8282> j'appelle un sourcier
-11:15 < B> je consulte un shaman
-11:15 < A> un consultant quoi
+11:14 < A> c'est galère de pas trouver la source de son problème  
+11:14 < A> vous faites comment vous ?  
+11:14 < merlin8282> j'appelle un sourcier  
+11:15 < B> je consulte un shaman  
+11:15 < A> un consultant quoi  
 
 ***
 
