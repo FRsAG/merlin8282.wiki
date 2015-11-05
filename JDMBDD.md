@@ -34,7 +34,7 @@
 13:25 < A> c'est du francais ?  
 13:25 < B> c'est noël  
 13:37 < merlin8282> ma mère ?  
-13:38 < merlin8282> (que celui qu in'a jamais dit une seule bêtise de sa vie me jette la première bière)  
+13:38 < merlin8282> (que celui qui n'a jamais dit une seule bêtise de sa vie me jette la première bière)  
 13:39  * C jette 3 bieres sur merlin8282  
 13:39 < C> (vides bien evidemment)  
 
@@ -118,7 +118,7 @@
 09:24 < A> dites, c'est quoi la commande / technique pour vérifier si on a pas des IP ou des macs en double sur un lan ?  
 09:27 < B> A: arp -a  
 09:27 < B> tu fais des broadcasts et arp -a  
-09:28 < B> si t as un doute sur un ip, tu la ping  
+09:28 < B> si t as un doute sur une ip, tu la ping  
 09:28 < B> la command ping t avertira des dups d icmp_seq  
 09:29 < C> B: c'est valide que si tu a 2 machines qui ont la même IP & la même mac  
 09:29 < B> non pas la meme mac  
@@ -138,6 +138,99 @@
 
 14:33 < A> selon vous un freeze régulier d'un client nfs sur linux ca peut venir de quoi ?  
 14:34 < merlin8282> A: la clim  
+
+***
+
+09:41 < merlin8282> Bonjour à tous les clavardeurs, geeks, libristes, petit(e)s et grand(e)s, lutins, elfes fées trolls et autres (oui oui, je sais qu'il y en a !)  
+10:14 < A> merlin8282: il faut pas parler des autres, sur internet personne ne sais que je suis un chat  
+
+***
+
+11:08 < A> c'est bien, les vacances  
+11:12 < B> ca coute des sioux  
+11:12 < A> ouais mais c'est l'occasion de voir des indiens  
+
+***
+
+14:51 < A> par contre moi je cherche un peu de ram éventuellement  
+14:53 < B> mange du poisson  
+15:00  * merlin8282 insère un turbot dans un slot RAM de son ordi  
+15:01 < B> ca va toujours plus vite avec le turbo  
+15:02  * A se rapelle l'époque ou tu pouvais activer des turbo dans le bios  
+15:03 < A> je crois même que j'avais un pote qui pouvait activer un turbo avec un genre de bouton on/off  
+15:03 < C> avec le bouton turbo !  
+15:03 < C> sur les 486, activation du fpu externe  
+15:03 < C> de mémoire  
+15:03 < A> ouais !  
+15:03 < merlin8282> yess  
+15:03 < A> ha je savais pas que ça faisait  
+15:03 < C> moi je me rappel du cache cpu sur les cm  
+15:04 < A> mais je me disai "quel intérêt de désactiver le turbo"...  
+15:04 < merlin8282> transylvania: ouais, moi j'ai aussi un cache CPU, c'est un bout de plastique qui le recouvre  
+
+***
+
+15:48 < A> en fait je cherche à être prévenu des failles nginx django java tout ça, sans m'inscrire à toutes les ML de la planete  
+15:48 < A> j'ai bien les DSA debian mais c'est pas proactif  
+15:50 < A> B: je pense que je cherche la base CVE global quoi  
+15:50 < A> http://cve.mitre.org/compatible/alerts_announcements.html  
+15:50 < A> donc ça, i suppose  
+15:51 < merlin8282> iSuppose, c'est des suppositoires Apple ?  
+
+***
+
+11:21  * A se considère en pause lorsqu'il tape une ligne sur irc  
+11:22  * merlin8282 se considère en pause quand il n'arrive plus à bouger  
+
+***
+
+12:28 < A> pu****, je me fais chier, c'est horrible  
+12:30 < B> A: code moi une lib qui utilise ecore et libssh, pour pouvoir avoir des events sur libssh, et s en servir en async dans les apps  
+12:32 < A> B: un truc que je sais faire peut être ?  
+12:32 < B> bah ca t apprendra a le faire =)  
+12:32 < B> c est encore mieux  
+12:33 < merlin8282> ou sinon tu peux élaborer un plan démoniaque pour dominer le monde  
+
+***
+
+10:59 < A> bondour :)  
+11:00 < B> boudur?  
+11:00 < A> a prononcer avec l'accent chinois  
+11:01 < merlin8282> le smiley, on le prononce comment avec l'accent chinois ?  
+11:01 < merlin8282> |) ?  
+11:06 < C> bonzour aussi  
+11:07 < B> merlin8282: manque le chapeau d epoque : <|)  
+11:11 < A> lol  
+11:13 < B> merlin8282: sinon ton smiley ressemble beaucoup a l animateur de l emission capital  
+11:13 < B> avec ses gros sourcils  
+11:17 < C> http://piratesourcil.blogspot.fr/ ?  
+11:30 < D> B: ça fait un paquet d'années que c'est plus Emmanuel Chain qui présente :)  
+11:30 < B> baaaheuuuuu  
+11:30 < B> peut etre, je ne regarde pas  
+11:34 < merlin8282> maintenant, c'est Emmanuel Table  
+11:37 < B> ah on reste dans l emmanuel  
+11:37 < B> on change pas tout d un coup  
+11:43 < merlin8282> B: c'est le jeu de mots pourri de l'année 2013, en rapport avec ipchains/iptables...  
+11:43  * merlin8282 vous autorise à balancer tomates et œufs pourris  
+11:43 < B> ah bah non du coup moi je l aime bien  
+11:44 < B> mais elle est pas evidente  
+11:44 < B> maintenant que je l ai comprise, ca va  
+11:45 < B> mais faut dire que j aime bien quand c est nul a partir du moment que c est fait en ayant conscience de ce fait.  
+
+***
+
+16:36 < A> hey quelqu'un aurait des retours sur de la supervision windows powered (parc essentielement windows donc faudrait un outil qui tourne sous windows) ?  
+16:38 < B> y dit des gros mots le monsieur  
+16:40 < merlin8282> B: c'est le mot "supervision" que tu comprends pas ?  
+16:40 < B> merlin8282: windows  
+
+***
+
+11:14 < A> c'est galère de pas trouver la source de son problème
+11:14 < A> vous faites comment vous ?
+11:14 < merlin8282> j'appelle un sourcier
+11:15 < B> je consulte un shaman
+11:15 < A> un consultant quoi
 
 ***
 
