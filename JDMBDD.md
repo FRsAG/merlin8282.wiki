@@ -245,7 +245,7 @@
 ***
 
 11:10 -!- Netsplit *.net <-> *.split quits: A\`2  
-11:10 -!- A\`3 [~A@w.x.y.z] has joined #frsag  
+11:10 -!- A\`3 [~A\@w.x.y.z] has joined #frsag  
 11:10 < merlin8282> A\`3: tu imagines comment j'en suis arrivé à merlin8282...  
 11:10 < A\`3> \o/  
 11:11 < B> erf, mais pourquoi vous changez ?  
