@@ -234,3 +234,45 @@
 
 ***
 
+10:58  * A vient d'exploser son siège de bureau...  
+10:58 < merlin8282> krion: bosse debout  
+10:59 < C> arrete de grossir  
+10:59 < B> krion: met toi à genou  
+10:59 < B> comme à l'église  
+10:59 < B> incline toi devant NFS  
+10:59 < A> =)  
+
+***
+
+11:10 -!- Netsplit *.net <-> *.split quits: A`2  
+11:10 -!- A`3 [~A@w.x.y.z] has joined #frsag  
+11:10 < merlin8282> A`3: tu imagines comment j'en suis arrivé à merlin8282...  
+11:10 < A`3> \o/  
+11:11 < B> erf, mais pourquoi vous changez ?  
+11:11 < merlin8282> B: personne t'a jamais dit "+1" ?  
+11:11 < C> héhé  
+11:11 < A`3> j'ai pas volontairement changé hein, me suis juste fait virer comme un malpropre :p  
+11:12 < merlin8282> et puis, comme tu le sais, "y'a que les cons qui ne changent pas d'avis" (et ce qui suit...)  
+
+***
+
+11:14 < A> ces gens ils savent pas ce qu'il veulent, ils veulent que je donne un nome a leur vm et ils me disent pas quoi "comme tu veux" alors je les appelle zglorg1  
+11:15 < A> zglorg2 ...  
+11:15 < A> et la ils sont pas content  
+11:15 < B> étonnant :p  
+11:17 < merlin8282> :))  
+11:17 < C> ils auraient préféré zorglub à la place de zglorg c'est pour ca  
+11:17 < merlin8282> non, moi je pense plutôt qu'ils auraient voulu la première lettre en majuscule.  
+11:18 < A> pour le dns, ca change pas grand chose :)  
+11:19 < C> merlin8282: ah oui pas pensé a ça  
+11:20 < merlin8282> A: la prochaine fois, utilise uniquement une combinaison des caractères suivants lI1t 0OQD 8B  
+11:20 < merlin8282> genre lIll1l1Il1  
+11:20 < A> pas con, j'y penserai  
+[...]  
+11:21 < D> A: fallait la nommer "commetuveux"  
+11:21 < A> je verrai plus une tradution binaire : I011ilo  
+11:21 < E> A: sinon y a le binaire ;p  
+11:38 < A> je préfère les décimales de pi  
+
+***
+
