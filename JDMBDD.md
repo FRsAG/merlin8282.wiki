@@ -244,14 +244,14 @@
 
 ***
 
-11:10 -!- Netsplit *.net <-> *.split quits: A`2  
-11:10 -!- A`3 [~A@w.x.y.z] has joined #frsag  
-11:10 < merlin8282> A`3: tu imagines comment j'en suis arrivé à merlin8282...  
-11:10 < A`3> \o/  
+11:10 -!- Netsplit *.net <-> *.split quits: A\`2  
+11:10 -!- A\`3 [~A@w.x.y.z] has joined #frsag  
+11:10 < merlin8282> A\`3: tu imagines comment j'en suis arrivé à merlin8282...  
+11:10 < A\`3> \o/  
 11:11 < B> erf, mais pourquoi vous changez ?  
 11:11 < merlin8282> B: personne t'a jamais dit "+1" ?  
 11:11 < C> héhé  
-11:11 < A`3> j'ai pas volontairement changé hein, me suis juste fait virer comme un malpropre :p  
+11:11 < A\`3> j'ai pas volontairement changé hein, me suis juste fait virer comme un malpropre :p  
 11:12 < merlin8282> et puis, comme tu le sais, "y'a que les cons qui ne changent pas d'avis" (et ce qui suit...)  
 
 ***
