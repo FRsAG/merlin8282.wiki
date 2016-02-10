@@ -285,3 +285,8 @@
 
 ***
 
+13:04 < A> bon j ai un patch relou a ecrire donc je passe en mode authiste  
+13:04 < merlin8282> authiste ? Tu authentifies les gens ?  
+
+***
+
