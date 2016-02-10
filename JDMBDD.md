@@ -235,9 +235,9 @@
 ***
 
 10:58  * A vient d'exploser son siège de bureau...  
-10:58 < merlin8282> krion: bosse debout  
+10:58 < merlin8282> A: bosse debout  
 10:59 < C> arrete de grossir  
-10:59 < B> krion: met toi à genou  
+10:59 < B> A: met toi à genou  
 10:59 < B> comme à l'église  
 10:59 < B> incline toi devant NFS  
 10:59 < A> =)  
@@ -256,7 +256,7 @@
 
 ***
 
-11:14 < A> ces gens ils savent pas ce qu'il veulent, ils veulent que je donne un nome a leur vm et ils me disent pas quoi "comme tu veux" alors je les appelle zglorg1  
+11:14 < A> ces gens ils savent pas ce qu'il veulent, ils veulent que je donne un nom a leur vm et ils me disent pas quoi "comme tu veux" alors je les appelle zglorg1  
 11:15 < A> zglorg2 ...  
 11:15 < A> et la ils sont pas content  
 11:15 < B> étonnant :p  
