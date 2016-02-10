@@ -166,7 +166,7 @@
 15:03 < A> ha je savais pas que ça faisait  
 15:03 < C> moi je me rappel du cache cpu sur les cm  
 15:04 < A> mais je me disai "quel intérêt de désactiver le turbo"...  
-15:04 < merlin8282> transylvania: ouais, moi j'ai aussi un cache CPU, c'est un bout de plastique qui le recouvre  
+15:04 < merlin8282> C: ouais, moi j'ai aussi un cache CPU, c'est un bout de plastique qui le recouvre  
 
 ***
 
