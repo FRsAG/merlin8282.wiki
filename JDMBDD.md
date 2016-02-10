@@ -276,3 +276,12 @@
 
 ***
 
+11:04 < A> B: j'ai vu tes collègues hier  
+11:09 < B> ah ah bourré ou sobre ?  
+11:09 < A> B: ils avaient pas l'air frais  
+11:10 < A> c'était hier matin  
+11:10 < merlin8282> avec un 's' à "bourré" ça concernerait les collègues, mais là tu veux dire qu'il s'agit de A ;-)  
+11:11 < B> merlin8282: héhé t'inquiète les collègues comme A ont un gros passif d'alcoolos :-)  
+
+***
+
