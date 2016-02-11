@@ -294,8 +294,12 @@
 
 ***
 
-11:04 < A> B: yep, c'est pour ça qu'il faut tester, tester et encore tester...
-11:05 < merlin8282> ...et une fois que tu arrives au test ultime (le test aux stérones), tu deviens un vrai homme
+11:04 < A> B: yep, c'est pour ça qu'il faut tester, tester et encore tester...  
+11:05 < merlin8282> ...et une fois que tu arrives au test ultime (le test aux stérones), tu deviens un vrai homme  
 
 ***
 
+16:37 < merlin8282> genre A tout le monde sait que c'est un bot  
+16:38 < A> merlin8282: s'toi le bot  
+
+***
