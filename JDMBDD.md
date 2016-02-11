@@ -303,3 +303,9 @@
 16:38 < A> merlin8282: s'toi le bot  
 
 ***
+
+14:43 < A> c'est un peu casse couille un travailleur remote... 
+14:44 < merlin8282> c'est toujours mieux qu'un glandeur remote :p  
+
+***
+
