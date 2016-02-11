@@ -146,6 +146,10 @@
 
 ***
 
+# 2013
+
+***
+
 11:08 < A> c'est bien, les vacances  
 11:12 < B> ca coute des sioux  
 11:12 < A> ouais mais c'est l'occasion de voir des indiens  
@@ -287,6 +291,11 @@
 
 13:04 < A> bon j ai un patch relou a ecrire donc je passe en mode authiste  
 13:04 < merlin8282> authiste ? Tu authentifies les gens ?  
+
+***
+
+11:04 < A> B: yep, c'est pour ça qu'il faut tester, tester et encore tester...
+11:05 < merlin8282> ...et une fois que tu arrives au test ultime (le test aux stérones), tu deviens un vrai homme
 
 ***
 
