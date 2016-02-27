@@ -309,3 +309,8 @@
 
 ***
 
+17:46 < A> t'façon j'aime pas redhat  
+17:48  * merlin8282 lance un chapeau bleu sur A  
+
+***
+
